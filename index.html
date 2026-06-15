@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Grade Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero-card">
+      <div class="hero-copy">
+        <h1>Student Grade Calculator</h1>
+        <p>Enter your subject marks to calculate total, average percentage, and grade instantly.</p>
+      </div>
+      <div class="hero-form card">
+        <div class="field-group">
+          <label for="subjectCount">Number of subjects</label>
+          <input id="subjectCount" type="number" min="1" max="20" value="5" />
+          <button id="generateBtn" class="primary-btn">Generate fields</button>
+        </div>
+        <div id="subjectFields" class="subject-fields"></div>
+        <div class="actions">
+          <button id="calculateBtn" class="primary-btn">Calculate Grade</button>
+          <button id="resetBtn" class="secondary-btn">Reset</button>
+        </div>
+        <div id="errorMessage" class="error-message" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="grade-card card" aria-label="Grade summary">
+      <h2>Grade Card</h2>
+      <div class="result-row">
+        <span>Total Marks</span>
+        <strong id="totalMarks">--</strong>
+      </div>
+      <div class="result-row">
+        <span>Average Percentage</span>
+        <strong id="averagePercentage">--</strong>
+      </div>
+      <div class="result-row">
+        <span>Grade</span>
+        <strong id="gradeResult">--</strong>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
